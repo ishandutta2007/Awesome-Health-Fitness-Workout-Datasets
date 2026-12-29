@@ -67,6 +67,7 @@ Structured catalogs of strength exercises, calisthenics, gym routines, muscle ta
 * **[wrkout Exercise DB](https://github.com/wrkout/exercises.json)** [![GitHub_Stars](https://img.shields.io/github/stars/wrkout/exercises.json?style=social&color=white)](https://github.com/wrkout/exercises.json/stargazers) - Clean, developer-friendly JSON collection of exercise names, aliases, target body parts, and muscle groups.
 * **[RepDB Exercise Dataset](https://github.com/RepDB/exercise-dataset)** [![GitHub_Stars](https://img.shields.io/github/stars/RepDB/exercise-dataset?style=social&color=white)](https://github.com/RepDB/exercise-dataset/stargazers) - Curated workout movement catalog mapped with primary/secondary muscle targets and execution cues.
 * **[OpenFitness](https://github.com/openfitness)** - Open schemas and machine-readable data structures for workout routines, set/rep schemas, and exercise definitions.
+* **[Turbolift Open Data](https://github.com/TommyTurboTech/turbolift-open-data)** [![GitHub_Stars](https://img.shields.io/github/stars/TommyTurboTech/turbolift-open-data?style=social&color=white)](https://github.com/TommyTurboTech/turbolift-open-data/stargazers) - CC BY 4.0 JSON/CSV vocabulary of 295 lifts and 1,002 lifter aliases with movement pattern, equipment and primary/secondary muscles, plus raw squat, bench and deadlift reference levels from OpenPowerlifting (CC0).
 
 ---
 
